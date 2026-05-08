@@ -1,0 +1,261 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "email": "admin@example.com",
+            "username": "admin",
+            "full_name": "System Admin",
+            "is_active": true,
+            "roles": [
+                "admin",
+                "editor"
+            ],
+            "created_at": "2026-01-01T10:00:00Z",
+            "profile": {
+                "age": 30,
+                "phone": "+1-202-555-0101",
+                "address": {
+                    "line1": "123 Main St",
+                    "city": "New York",
+                    "country": "USA",
+                    "zip": "10001"
+                }
+            }
+        },
+        {
+            "id": 2,
+            "email": "sara@example.com",
+            "username": "sara_dev",
+            "full_name": "Sara Khan",
+            "is_active": true,
+            "roles": [
+                "user"
+            ],
+            "created_at": "2026-01-02T11:30:00Z",
+            "profile": {
+                "age": 24,
+                "phone": "+1-202-555-0102",
+                "address": {
+                    "line1": "45 Lake View",
+                    "city": "Chicago",
+                    "country": "USA",
+                    "zip": "60601"
+                }
+            }
+        },
+        {
+            "id": 3,
+            "email": "john@example.com",
+            "username": "john_api",
+            "full_name": "John Doe",
+            "is_active": false,
+            "roles": [
+                "user",
+                "moderator"
+            ],
+            "created_at": "2026-01-03T09:15:00Z",
+            "profile": {
+                "age": 28,
+                "phone": "+1-202-555-0103",
+                "address": {
+                    "line1": "890 River Rd",
+                    "city": "Austin",
+                    "country": "USA",
+                    "zip": "73301"
+                }
+            }
+        },
+        {
+            "id": 4,
+            "email": "jane@example.com",
+            "username": "jane_dev",
+            "full_name": "Jane Smith",
+            "is_active": true,
+            "roles": [
+                "user"
+            ],
+            "created_at": "2026-01-04T09:00:00Z",
+            "profile": {
+                "age": 26,
+                "phone": "+1-202-555-0104",
+                "address": {
+                    "line1": "321 Oak Ave",
+                    "city": "Los Angeles",
+                    "country": "USA",
+                    "zip": "90210"
+                }
+            }
+        },
+        {
+            "id": 4,
+            "email": "jane@example.com",
+            "username": "jane_dev",
+            "full_name": "Jane Smith",
+            "is_active": true,
+            "roles": [
+                "user"
+            ],
+            "created_at": "2026-01-04T09:00:00Z",
+            "profile": {
+                "age": 26,
+                "phone": "+1-202-555-0104",
+                "address": {
+                    "line1": "321 Oak Ave",
+                    "city": "Los Angeles",
+                    "country": "USA",
+                    "zip": "90210"
+                }
+            }
+        }
+    ],
+    "categories": [
+        {
+            "id": 1,
+            "name": "Electronics",
+            "slug": "electronics"
+        },
+        {
+            "id": 2,
+            "name": "Books",
+            "slug": "books"
+        },
+        {
+            "id": 3,
+            "name": "Clothing",
+            "slug": "clothing"
+        }
+    ],
+    "products": [
+        {
+            "id": 101,
+            "name": "Wireless Mouse",
+            "description": "Ergonomic Bluetooth mouse",
+            "price": 29.99,
+            "stock": 120,
+            "category_id": 1,
+            "tags": [
+                "wireless",
+                "office",
+                "bluetooth"
+            ],
+            "rating": 4.4,
+            "is_published": true
+        },
+        {
+            "id": 102,
+            "name": "FastAPI in Action",
+            "description": "Hands-on guide to FastAPI",
+            "price": 39.5,
+            "stock": 45,
+            "category_id": 2,
+            "tags": [
+                "python",
+                "api",
+                "backend"
+            ],
+            "rating": 4.8,
+            "is_published": true
+        },
+        {
+            "id": 103,
+            "name": "Classic Hoodie",
+            "description": "Unisex cotton hoodie",
+            "price": 49.0,
+            "stock": 0,
+            "category_id": 3,
+            "tags": [
+                "winter",
+                "fashion"
+            ],
+            "rating": 4.1,
+            "is_published": false
+        }
+    ],
+    "orders": [
+        {
+            "id": 5001,
+            "user_id": 2,
+            "status": "processing",
+            "created_at": "2026-02-10T14:20:00Z",
+            "items": [
+                {
+                    "product_id": 101,
+                    "quantity": 2,
+                    "unit_price": 29.99
+                },
+                {
+                    "product_id": 102,
+                    "quantity": 1,
+                    "unit_price": 39.5
+                }
+            ],
+            "shipping": {
+                "method": "standard",
+                "cost": 6.99,
+                "address": "45 Lake View, Chicago, USA"
+            },
+            "total": 106.47
+        },
+        {
+            "id": 5002,
+            "user_id": 3,
+            "status": "cancelled",
+            "created_at": "2026-02-11T08:10:00Z",
+            "items": [
+                {
+                    "product_id": 103,
+                    "quantity": 1,
+                    "unit_price": 49.0
+                }
+            ],
+            "shipping": {
+                "method": "express",
+                "cost": 12.0,
+                "address": "890 River Rd, Austin, USA"
+            },
+            "total": 61.0
+        }
+    ],
+    "posts": [
+        {
+            "id": 9001,
+            "author_id": 1,
+            "title": "Getting Started with FastAPI",
+            "content": "Learn routers, models, and dependencies.",
+            "is_published": true,
+            "created_at": "2026-03-01T07:00:00Z",
+            "comments": [
+                {
+                    "id": 1,
+                    "user_id": 2,
+                    "text": "Great intro!",
+                    "likes": 3
+                },
+                {
+                    "id": 2,
+                    "user_id": 3,
+                    "text": "Helpful examples.",
+                    "likes": 1
+                }
+            ]
+        },
+        {
+            "id": 9002,
+            "author_id": 2,
+            "title": "Async SQLAlchemy Tips",
+            "content": "Use async sessions and proper transaction scopes.",
+            "is_published": false,
+            "created_at": "2026-03-05T12:45:00Z",
+            "comments": []
+        }
+    ],
+    "meta": {
+        "version": "1.0",
+        "seeded_at": "2026-05-01T00:00:00Z",
+        "notes": [
+            "Use for CRUD endpoints",
+            "Test pagination/filter/sort",
+            "Practice nested response models and validation"
+        ]
+    }
+}
